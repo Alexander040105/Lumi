@@ -1,0 +1,14 @@
+{
+  "circuit_breaker": {
+    "consecutive_failures": 0,
+    "opened_at": null,
+    "state": "CLOSED"
+  },
+  "last_cycle_at": 1796997445.8793814,
+  "endpoint_last_run": {
+    "backend_health": 1796997443.4797144,
+    "backend_energy_data": 1796997443.9596393,
+    "backend_municipalities": 1796997445.257478,
+    "frontend_ecosim": 1796997445.8764653
+  }
+}
